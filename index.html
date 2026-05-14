@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rafael Nazareth</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <!-- O ID e a Classe inicial definem o tema civil no carregamento da página -->
+  <body id="sc_rafael_body" class="sc_rafael_tema_civil">
+    <div class="sc_rafael_container">
+      <!-- Botão único de transformação conforme exigido no desafio -->
+      <button
+        id="sc_rafael_btn_transformar"
+        class="sc_rafael_btn"
+        onclick="sc_rafael_muda()"
+      >
+        Transformar!
+      </button>
+
+      <div class="sc_rafael_grid_cards">
+        <!-- Card 1: Nome -->
+        <div class="sc_rafael_card" id="sc_rafael_card_nome">
+          <h2 id="sc_rafael_titulo_nome">Rafael Henrique da Silva Nazareth</h2>
+        </div>
+
+        <!-- Card 2: Foto -->
+        <div class="sc_rafael_card" id="sc_rafael_card_foto">
+          <img
+            id="sc_rafael_img_perfil"
+            class="sc_rafael_img_estilo"
+            src="imagens/Perfil.png"
+            alt="Foto de Perfil"
+          />
+        </div>
+
+        <!-- Card 3: Idade -->
+        <div class="sc_rafael_card" id="sc_rafael_card_idade">
+          <p>
+            <strong>Idade:</strong>
+            <span id="sc_rafael_texto_idade">30 anos</span>
+          </p>
+        </div>
+
+        <!-- Card 4: Hobby -->
+        <div class="sc_rafael_card" id="sc_rafael_card_hobby">
+          <p>
+            <strong>Hobby:</strong>
+            <span id="sc_rafael_texto_hobby"
+              >Brincar com meu filho e estar com amigos e família</span
+            >
+          </p>
+        </div>
+
+        <!-- Card 5: Comida Predileta -->
+        <div class="sc_rafael_card" id="sc_rafael_card_comida">
+          <p>
+            <strong>Comida Predileta:</strong>
+            <span id="sc_rafael_texto_comida">Strogonoff</span>
+          </p>
+        </div>
+
+        <!-- Card 6: Descrição -->
+        <div class="sc_rafael_card" id="sc_rafael_card_desc">
+          <p>
+            <strong>Descrição:</strong>
+            <span id="sc_rafael_texto_desc"
+              >Estudante de Análise e Desenvolvimento de Sistemas na FCMSCSP.
+              Divido a vida entre a tecnologia, a família e campanhas de
+              RPG.</span
+            >
+          </p>
+        </div>
+
+        <!-- Card 7: Extra 1 -->
+        <div class="sc_rafael_card" id="sc_rafael_card_extra1">
+          <p>
+            <strong id="sc_rafael_label_extra1">Anime Favorito:</strong>
+            <span id="sc_rafael_texto_extra1">One Piece</span>
+          </p>
+        </div>
+
+        <!-- Card 8: Extra 2 -->
+        <div class="sc_rafael_card" id="sc_rafael_card_extra2">
+          <p>
+            <strong id="sc_rafael_label_extra2">Profissão:</strong>
+            <span id="sc_rafael_texto_extra2">Estudante</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

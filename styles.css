@@ -1,0 +1,135 @@
+/* RESET BÁSICO */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+/* 
+  .sc_rafael_tema_civil:
+  Classe que define as cores da página na identidade normal (fundos claros e textos escuros). 
+  Usa um 'transition' para a mudança de cor ser suave.
+*/
+.sc_rafael_tema_civil {
+  background-color: #f0f4f8;
+  color: #333333;
+  transition: all 0.5s ease;
+}
+
+/* 
+  .sc_rafael_tema_heroi:
+  Classe que altera radicalmente a identidade visual da página para um tom sombrio e mágico de RPG. 
+  Aplicada no body via JavaScript.
+*/
+.sc_rafael_tema_heroi {
+  background-color: #b60000;
+  color: #e0d4f5;
+  transition: all 0.5s ease;
+}
+
+/* 
+  .sc_rafael_container:
+  Limita a largura máxima do site, centraliza o conteúdo horizontalmente com margin e adiciona espaçamento interno.
+*/
+.sc_rafael_container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* 
+  .sc_rafael_grid_cards:
+  Aplica o CSS Grid Layout para organizar os cards em 3 colunas de tamanhos iguais, com um espaçamento (gap) entre eles.
+*/
+.sc_rafael_grid_cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* 
+  .sc_rafael_card:
+  Define o visual individual de cada bloco de informação (fundo branco, bordas arredondadas e uma sombra leve).
+*/
+.sc_rafael_card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  color: #333333; /* Força o texto escuro na versão civil */
+}
+
+/* 
+  .sc_rafael_tema_heroi .sc_rafael_card:
+  Altera a cor de fundo e o texto especificamente dos cards quando a classe do herói está ativa no body.
+*/
+.sc_rafael_tema_heroi .sc_rafael_card {
+  background-color: #ffffff;
+  color: #000000;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  border: 1px solid #000000;
+}
+
+/* 
+  .sc_rafael_img_estilo:
+  Deixa a imagem de perfil redonda, com bordas e garante que ela se adapte ao tamanho máximo do contêiner.
+*/
+.sc_rafael_img_estilo {
+  width: 300px;
+  max-width: 200px;
+  transition: border-color 0.5s;
+}
+
+/* 
+  .sc_rafael_tema_heroi .sc_rafael_img_estilo:
+  Muda a cor da borda da foto de perfil para roxo mágico na versão de herói.
+*/
+.sc_rafael_tema_heroi .sc_rafael_img_estilo {
+  border-color: #8a2be2;
+}
+
+/* 
+  .sc_rafael_btn:
+  Estiliza o botão principal, retirando bordas padrão, ajustando cores, espaçamento e o cursor do mouse.
+*/
+.sc_rafael_btn {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition:
+    background-color 0.3s ease,
+    transform 0.1s;
+}
+
+/* Efeito ao clicar no botão */
+.sc_rafael_btn:active {
+  transform: scale(0.95);
+}
+
+/* 
+  .sc_rafael_tema_heroi .sc_rafael_btn:
+  Altera a cor do botão na versão herói para combinar com a nova paleta de cores.
+*/
+.sc_rafael_tema_heroi .sc_rafael_btn {
+  background-color: #490505;
+}
+
+/* 
+  @media (max-width: 768px):
+  Media Query que verifica se a tela tem 768px de largura ou menos (tablets e celulares). 
+  Se for o caso, altera o Grid para apenas 1 coluna, empilhando os cards verticalmente para manter a responsividade.
+*/
+@media (max-width: 768px) {
+  .sc_rafael_grid_cards {
+    grid-template-columns: 1fr;
+  }
+}
